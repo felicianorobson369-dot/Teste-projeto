@@ -1,0 +1,17 @@
+{
+  "name": "Descubra Gravatá",
+  "short_name": "Descubra Gravatá",
+  "description": "Conheça os atrativos e experiências de Gravatá, Pernambuco.",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#fbfaf6",
+  "theme_color": "#244b35",
+  "icons": [
+    {
+      "src": "icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}

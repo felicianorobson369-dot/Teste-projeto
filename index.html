@@ -1,0 +1,123 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#244b35">
+  <meta name="description" content="Descubra Gravatá: conheça os atrativos, experiências e lugares de Gravatá, Pernambuco.">
+  <title>Descubra Gravatá | Sua cidade. Novas descobertas.</title>
+  <link rel="manifest" href="manifest.json">
+  <link rel="icon" href="icon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="#inicio" aria-label="Descubra Gravatá - início">
+      <span class="brand-mark">✳</span>
+      <span><strong>Descubra</strong><small>GRAVATÁ</small></span>
+    </a>
+    <button class="menu-toggle" id="menuToggle" aria-label="Abrir menu" aria-expanded="false">☰</button>
+    <nav class="nav" id="nav">
+      <a href="#inicio">Início</a>
+      <a href="#explore">Explorar</a>
+      <a href="#sobre">Sobre o projeto</a>
+      <a class="nav-cta" href="#parceiros">Seja parceiro</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero" id="inicio">
+      <div class="hero-shade"></div>
+      <div class="hero-content">
+        <span class="eyebrow">GRAVATÁ • PERNAMBUCO</span>
+        <h1>Sua cidade.<br><em>Novas descobertas.</em></h1>
+        <p>Encontre lugares, conheça histórias e descubra experiências especiais em Gravatá.</p>
+        <a class="button button-light" href="#explore">Começar a explorar <span>→</span></a>
+      </div>
+      <div class="hero-note"><span>✳</span> Valorize o que é nosso</div>
+    </section>
+
+    <section class="intro section-wrap">
+      <div>
+        <span class="eyebrow eyebrow-green">DESCUBRA MAIS PERTO</span>
+        <h2>Gravatá tem muito<br>para <em>mostrar.</em></h2>
+      </div>
+      <p>Às vezes, os lugares mais especiais estão pertinho da gente. Nossa proposta é reunir informações turísticas em um só lugar e aproximar visitantes, moradores e empreendedores locais.</p>
+    </section>
+
+    <section class="explore section-wrap" id="explore">
+      <div class="section-heading">
+        <div>
+          <span class="eyebrow eyebrow-green">ENCONTRE SUA EXPERIÊNCIA</span>
+          <h2>O que você quer <em>descobrir?</em></h2>
+        </div>
+        <p>Explore as categorias e encontre novas possibilidades.</p>
+      </div>
+
+      <label class="search-box">
+        <span aria-hidden="true">⌕</span>
+        <input id="searchInput" type="search" placeholder="Pesquisar lugares ou categorias..." aria-label="Pesquisar lugares ou categorias">
+      </label>
+
+      <div class="category-grid" id="categoryGrid">
+        <button class="category-card active" data-category="todos"><span class="category-icon">✳</span><strong>Todos</strong><small>Ver categorias</small></button>
+        <button class="category-card" data-category="natureza"><span class="category-icon">♧</span><strong>Natureza e aventura</strong><small>Ar livre e paisagens</small></button>
+        <button class="category-card" data-category="historia"><span class="category-icon">⌂</span><strong>História e cultura</strong><small>Memórias da cidade</small></button>
+        <button class="category-card" data-category="gastronomia"><span class="category-icon">❋</span><strong>Gastronomia</strong><small>Sabores da região</small></button>
+        <button class="category-card" data-category="hospedagem"><span class="category-icon">⌂</span><strong>Hospedagem e lazer</strong><small>Descanse e aproveite</small></button>
+        <button class="category-card" data-category="compras"><span class="category-icon">◇</span><strong>Artesanato e compras</strong><small>Talentos locais</small></button>
+        <button class="category-card" data-category="experiencias"><span class="category-icon">✧</span><strong>Experiências</strong><small>Vivências especiais</small></button>
+      </div>
+
+      <div class="results-heading">
+        <h3>Explore Gravatá</h3>
+        <span class="result-count" id="resultCount">Catálogo em construção</span>
+      </div>
+      <div class="empty-state" id="emptyState">
+        <span class="empty-icon">✳</span>
+        <h3>Estamos preparando novas descobertas</h3>
+        <p>Os atrativos serão adicionados após pesquisa e confirmação das informações com seus responsáveis.</p>
+      </div>
+    </section>
+
+    <section class="trust-band">
+      <div class="trust-inner">
+        <span class="eyebrow">INFORMAÇÃO COM RESPONSABILIDADE</span>
+        <h2>Conhecer é também<br><em>valorizar e cuidar.</em></h2>
+        <p>Queremos apresentar informações úteis e verificadas, para que cada passeio seja planejado com mais tranquilidade e respeito aos lugares visitados.</p>
+        <div class="trust-points">
+          <span>✓ Informações confirmadas</span>
+          <span>✓ Respeito aos visitantes</span>
+          <span>✓ Valorização local</span>
+        </div>
+      </div>
+    </section>
+
+    <section class="about section-wrap" id="sobre">
+      <div class="about-symbol">✳</div>
+      <div>
+        <span class="eyebrow eyebrow-green">NOSSA IDEIA</span>
+        <h2>Uma cidade cheia de histórias.<br><em>Um lugar para descobrir.</em></h2>
+        <p>O Descubra Gravatá é uma iniciativa em desenvolvimento, idealizada no contexto da formação técnica em Guia de Turismo. Queremos conectar moradores, visitantes e atrativos locais por meio da informação e da valorização do turismo.</p>
+      </div>
+    </section>
+
+    <section class="partner" id="parceiros">
+      <div>
+        <span class="eyebrow">FAÇA PARTE</span>
+        <h2>Seu negócio faz parte<br>de Gravatá.</h2>
+        <p>É responsável por um atrativo ou serviço turístico? Queremos conhecer seu trabalho e conversar sobre uma possível parceria.</p>
+      </div>
+      <a class="button button-light" href="mailto:contato@exemplo.com?subject=Interesse%20em%20parceria%20-%20Descubra%20Gravat%C3%A1">Tenho interesse <span>→</span></a>
+      <small class="partner-note">Contato demonstrativo: deverá ser substituído por um endereço oficial antes da publicação.</small>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <a class="brand brand-footer" href="#inicio"><span class="brand-mark">✳</span><span><strong>Descubra</strong><small>GRAVATÁ</small></span></a>
+    <p>Sua cidade. Novas descobertas.</p>
+    <small>Projeto em desenvolvimento • Gravatá, Pernambuco</small>
+  </footer>
+  <script src="app.js"></script>
+</body>
+</html>

@@ -1,0 +1,16 @@
+DESCUBRA GRAVATÁ — PRIMEIRA VERSÃO
+
+Arquivos:
+- index.html: estrutura da página
+- styles.css: cores e aparência
+- app.js: menu e pesquisa de categorias
+- manifest.json: identidade PWA
+- service-worker.js: cache básico/offline
+- icon.svg: ícone
+
+IMPORTANTE ANTES DE PUBLICAR:
+1. O contato do botão "Tenho interesse" é demonstrativo (contato@exemplo.com). Troque por um contato oficial ou remova o botão.
+2. A fotografia de capa é carregada de um serviço externo e precisa de internet.
+3. Esta é uma demonstração inicial. Não contém cadastro real de estabelecimentos, banco de dados, reservas nem pagamentos.
+4. Publique em hospedagem HTTPS para testar a instalação PWA.
+5. Confirme direitos de uso das imagens e revise os textos com o Senac antes de divulgação oficial.
